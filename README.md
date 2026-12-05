@@ -1,176 +1,198 @@
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:0b132b,50:1c2541,100:3a506b&text=AYUSH%20JHA&fontColor=ffffff&fontSize=58&fontAlignY=40&desc=Machine%20Learning%20%7C%20Deep%20Learning%20%7C%20Software%20Development&descAlignY=63&descSize=17" alt="Ayush Jha banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:172554,100:0891b2&height=230&section=header&text=AYUSH%20JHA&fontSize=60&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Building%20Intelligent%20Systems%20%7C%20Learning%20%7C%20Innovating&descSize=16&descAlignY=60" />
 
-<h1>Hi, I'm Ayush Jha 👋</h1>
+<a href="https://github.com/learndiscipline234-glitch">
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Ayush+Jha+%F0%9F%91%8B;Machine+Learning+Enthusiast;Deep+Learning+%26+NLP+Explorer;AI+Application+Developer;DSA+%26+Competitive+Programming;Turning+Ideas+Into+Real+Projects+%F0%9F%9A%80" />
+</a>
 
-<h3>B.Tech ECE Student · Machine Learning Enthusiast · DSA & Software Development</h3>
+<br/>
 
-<p>
-  <a href="https://github.com/learndiscipline234-glitch">
-    <img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-161b22?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-  <a href="https://resume-ats-ruddy.vercel.app/">
-    <img src="https://img.shields.io/badge/Resume%20ATS-Live%20Demo-2563eb?style=for-the-badge&logo=vercel&logoColor=white" alt="Resume ATS live demo"/>
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=learndiscipline234-glitch&style=for-the-badge&color=0e7490&label=PROFILE+VIEWS" alt="Profile views"/>
-</p>
+<a href="https://github.com/learndiscipline234-glitch">
+<img src="https://img.shields.io/badge/GitHub-Explore%20Projects-0d1117?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://resume-ats-ruddy.vercel.app/">
+<img src="https://img.shields.io/badge/Resume-View%20Live-0891b2?style=for-the-badge&logo=vercel"/>
+</a>
 
-<a href="https://readme-typing-svg.herokuapp.com">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&duration=2600&pause=900&color=67E8F9&center=true&vCenter=true&width=650&lines=Building+practical+AI%2FML+applications;Exploring+NLP+and+Deep+Learning;Solving+DSA+problems;Learn+%E2%86%92+Build+%E2%86%92+Improve" alt="Animated typing intro"/>
+<img src="https://komarev.com/ghpvc/?username=learndiscipline234-glitch&style=for-the-badge&color=0891b2&label=PROFILE+VISITORS"/>
+
+</div>
+
+---
+
+## 🧑‍💻 About Me
+
+```yaml
+name: Ayush Jha
+education: B.Tech - Electronics & Communication Engineering
+university: MMMUT, Gorakhpur
+location: New Delhi, India
+
+interests:
+  - Machine Learning
+  - Deep Learning
+  - Natural Language Processing
+  - Generative AI
+  - Data Structures & Algorithms
+  - AI Research
+
+currently_learning:
+  - NLP
+  - LangChain
+  - LangGraph
+  - Backend Development
+
+problem_solving:
+  platforms: [LeetCode, CodeChef]
+  problems_solved: 300+
+  
+philosophy: "Learn → Build → Experiment → Improve"
+```
+
+<img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+
+- 🎓 ECE undergraduate passionate about software and AI.
+- 🤖 Exploring intelligent systems and practical ML applications.
+- 🔬 Interested in research-oriented development.
+- 💻 Practicing DSA and competitive programming.
+- 🚀 Building projects that solve real-world problems.
+
+<br clear="right"/>
+
+---
+
+## ⚡ Tech Arsenal
+
+<div align="center">
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css&theme=dark" />
+
+### Machine Learning & Deep Learning
+
+<img src="https://skillicons.dev/icons?i=tensorflow,opencv&theme=dark" />
+
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/NLP-6D5BD0?style=for-the-badge"/>
+
+### Backend & Development Tools
+
+<img src="https://skillicons.dev/icons?i=fastapi,flask,git,github,vscode,docker&theme=dark"/>
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/learndiscipline234-glitch/emotion">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=learndiscipline234-glitch&repo=emotion&theme=tokyonight&hide_border=true"/>
+</a>
+
+<a href="https://github.com/learndiscipline234-glitch/Resume-ATS">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=learndiscipline234-glitch&repo=Resume-ATS&theme=tokyonight&hide_border=true"/>
+</a>
+
+<a href="https://github.com/learndiscipline234-glitch/mental_health">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=learndiscipline234-glitch&repo=mental_health&theme=tokyonight&hide_border=true"/>
+</a>
+
+<a href="https://github.com/learndiscipline234-glitch/House-predictor">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=learndiscipline234-glitch&repo=House-predictor&theme=tokyonight&hide_border=true"/>
 </a>
 
 </div>
 
----
+### Other Projects
 
-## About Me
-
-I'm a **B.Tech student in Electronics & Communication Engineering** at **Madan Mohan Malaviya University of Technology (MMMUT), Gorakhpur**, interested in building useful software and AI-powered applications.
-
-- 🎓 **Education:** B.Tech, Electronics & Communication Engineering — MMMUT, Gorakhpur
-- 📍 **Current location:** New Delhi, India
-- 🤖 **Focus areas:** Machine Learning, Deep Learning, NLP, and Generative AI
-- 🧩 **Problem solving:** 300+ DSA problems solved
-- 🌱 **Currently exploring:** NLP, LangChain, LangGraph, and backend development
-- 🔬 **Interests:** AI research, intelligent systems, and real-world ML applications
+| Project | Description |
+|---|---|
+| 🌾 KisanSetu | Farmer-focused digital platform |
+| 🌐 Portfolio Website | Personal developer portfolio |
 
 ---
 
-## Featured Projects
-
-<table>
-<thead>
-<tr>
-<th align="left">Project</th>
-<th align="left">Overview</th>
-<th align="center">Links</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>🧠 Emotion Classification</strong></td>
-<td>NLP emotion classifier for sadness, joy, love, anger, fear, and surprise. Tested RNN, LSTM, GRU, and BiGRU; the BiGRU experiment achieved approximately 97% accuracy.</td>
-<td align="center"><a href="https://github.com/learndiscipline234-glitch/emotion">Repository</a></td>
-</tr>
-<tr>
-<td><strong>📄 AI Resume ATS Scorer</strong></td>
-<td>Resume analysis web application providing ATS-oriented scoring and improvement feedback.</td>
-<td align="center"><a href="https://github.com/learndiscipline234-glitch/Resume-ATS">Repository</a><br/><a href="https://resume-ats-ruddy.vercel.app/">Live Demo</a></td>
-</tr>
-<tr>
-<td><strong>🩺 Mental Health Predictor</strong></td>
-<td>Machine learning application that predicts a mental health score from student lifestyle and social-media-related factors, with a FastAPI backend.</td>
-<td align="center"><a href="https://github.com/learndiscipline234-glitch/mental_health">Repository</a></td>
-</tr>
-<tr>
-<td><strong>🏡 House Price Predictor</strong></td>
-<td>Machine learning project for predicting house prices from property features.</td>
-<td align="center"><a href="https://github.com/learndiscipline234-glitch/House-predictor">Repository</a></td>
-</tr>
-<tr>
-<td><strong>🌾 KisanSetu</strong></td>
-<td>Farmer-focused digital platform built as a web application.</td>
-<td align="center"><a href="https://github.com/learndiscipline234-glitch/kisansetu">Repository</a></td>
-</tr>
-<tr>
-<td><strong>🌐 Portfolio Website</strong></td>
-<td>Personal portfolio website showcasing projects and developer skills.</td>
-<td align="center"><a href="https://github.com/learndiscipline234-glitch/portfolio-website">Repository</a></td>
-</tr>
-</tbody>
-</table>
-
----
-
-## Tech Stack
+## 📊 GitHub Analytics
 
 <div align="center">
 
-**Machine Learning · Data Science · AI**
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=learndiscipline234-glitch&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"/>
 
-<img src="https://skillicons.dev/icons?i=python,tensorflow,opencv" alt="AI tools"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=learndiscipline234-glitch&layout=compact&theme=tokyonight&hide_border=true"/>
 
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
-<img src="https://img.shields.io/badge/NLP-6D5BD0?style=flat-square" alt="NLP"/>
+<br/><br/>
 
-<br/>
-
-**Programming · Backend · Tools**
-
-<img src="https://skillicons.dev/icons?i=cpp,python,js,html,css,fastapi,flask,git,github,vscode" alt="Programming and development tools"/>
-
-<img src="https://img.shields.io/badge/REST%20APIs-2563EB?style=flat-square" alt="REST APIs"/>
-<img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
+<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=learndiscipline234-glitch&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
-## GitHub Analytics
+## 📈 Contribution Activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=learndiscipline234-glitch&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=learndiscipline234-glitch&layout=compact&theme=github_dark&hide_border=true" alt="Top languages"/>
-
-<br/>
-
-<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=learndiscipline234-glitch&theme=github-dark-blue&hide_border=true" alt="Contribution streak"/>
-
-<br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=learndiscipline234-glitch&bg_color=0d1117&color=67e8f9&line=3b82f6&point=ffffff&area=true&hide_border=true" alt="GitHub activity graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=learndiscipline234-glitch&bg_color=0d1117&color=38bdf8&line=0ea5e9&point=ffffff&area=true&hide_border=true&custom_title=My%20Coding%20Activity"/>
 
 </div>
 
 ---
 
-## Coding Journey
+## 🐍 Watch My Contributions Get Eaten!
 
-- 💻 **300+ DSA problems solved**
-- 🧠 Studied core Machine Learning and Deep Learning concepts
-- 🧩 Practicing LeetCode and CodeChef
-- 🚀 Building and deploying AI/ML applications
-- 📚 Exploring NLP and Generative AI frameworks
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/learndiscipline234-glitch/learndiscipline234-glitch/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+
+</div>
 
 ---
 
-## Connect With Me
+## 🏆 Coding Journey
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=learndiscipline234-glitch&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1"/>
+
+</div>
+
+- 💻 Solved 300+ DSA problems.
+- 🧠 Studied Machine Learning and Deep Learning.
+- 🔍 Exploring NLP and Generative AI.
+- 🚀 Developing and deploying ML applications.
+- 📚 Continuously learning through projects and experimentation.
+
+---
+
+## 🤝 Let's Connect
 
 <div align="center">
 
 <a href="https://github.com/learndiscipline234-glitch">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<!-- Replace the LinkedIn URL below with your actual profile URL -->
+
 <a href="https://www.linkedin.com/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://resume-ats-ruddy.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Visit-0891b2?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<strong>“Learn the fundamentals. Build real systems. Optimize continuously.”</strong>
+### 💡 "Build things that matter. Understand what you build."
 
-</div>
+<br/>
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:172554,100:020617&height=120&section=footer"/>
 
-## Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/learndiscipline234-glitch/learndiscipline234-glitch/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/learndiscipline234-glitch/learndiscipline234-glitch/output/github-contribution-grid-snake.svg"/>
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/learndiscipline234-glitch/learndiscipline234-glitch/output/github-contribution-grid-snake.svg" width="100%"/>
-</picture>
-
-</div>
-
-<div align="center">
-  <sub>Thanks for visiting my profile ✨</sub>
 </div>
